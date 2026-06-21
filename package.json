@@ -1,0 +1,23 @@
+{
+  "name": "3d-virtual-whiteboard",
+  "version": "1.0.0",
+  "description": "多人在线3D虚拟白板 - 基于Three.js和WebSocket",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "three.js",
+    "websocket",
+    "whiteboard",
+    "3d",
+    "collaborative"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2"
+  }
+}
